@@ -23,7 +23,7 @@ Catatan dan latihan kode saat belajar pemrograman Golang dari dasar bersama Prog
 - [x] Tipe Data String (`string.go`)
 - [x] Variable (`variable.go`)
 - [x] Constant (`constant.go`)
-- [ ] Konversi Tipe Data
+- [x] Konversi Tipe Data
 - [ ] Type Declarations
 - [ ] Operasi Matematika
 - [ ] Operasi Perbandingan
